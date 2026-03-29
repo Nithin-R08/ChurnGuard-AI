@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+artifacts/*.csv
+artifacts/*.joblib
+artifacts/*.json
+artifacts/*.txt
+artifacts/figures/*.png
